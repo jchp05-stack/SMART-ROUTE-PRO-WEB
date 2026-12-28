@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#09090b"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Smart Route Pro">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./icon.svg">
+<link rel="stylesheet" href="./styles.css"><title>SMART ROUTE PRO</title>
+</head>
+<body>
+<header class="hero"><div class="brandline"><div class="mark">SR</div><div><div class="brand">SMART ROUTE PRO</div><div class="tagline">YOUR DAILY DELIVERY COMMAND CENTER</div></div><span class="live">● READY</span></div><h1>Plan your day.<br><em>Own your route.</em></h1><p>Organize every package, optimize your stops, and launch navigation.</p></header>
+<main>
+<section class="appearance panel"><label>COLOR THEME<select id="theme"><option>Red & Black</option><option>Inverted Light</option></select></label><label>FONT STYLE<select id="font"><option>Modern</option><option>Roboto</option><option>Serif</option></select></label></section>
+<section class="stats"><article class="stat panel"><small>TOTAL STOPS</small><strong id="total">0</strong></article><article class="stat panel"><small>DELIVERED</small><strong id="delivered">0</strong></article><article class="stat panel"><small>REMAINING</small><strong id="remaining">0</strong></article></section>
+<section class="panel progress"><div><b>DAILY COMPLETION</b><b id="percent">0%</b></div><div class="track"><span id="progressbar"></span></div></section>
+<section class="section"><div class="sectionhead"><div><h2>Your route</h2><p>Choose where your day starts and ends.</p></div></div><label>STARTING ADDRESS<input id="start" placeholder="Enter today's starting address" value="22102 DARDENNE ST"></label><label>END-AREA TARGET<input id="end" placeholder="Where should your last delivery be?" value="22287 Mulholland Hwy, Calabasas, CA 91302"></label></section>
+<section class="section"><h2>Add a package</h2><p>Enter the delivery address and where you placed the package.</p><label>DELIVERY ADDRESS<input id="address" autocomplete="street-address" placeholder="Street address, city, state, ZIP"></label><div class="two"><label>PACKAGE LOCATION<select id="location"><option>Trunk</option><option>Front passenger seat (copilot)</option><option>Driver-side back seat</option><option>Middle back seat</option><option>Passenger-side back seat</option></select></label><label>PACKAGE TYPE<select id="type"><option>Plastic bag / envelope</option><option>Small box</option><option>Big box</option></select></label></div><button class="btn primary" id="add">＋ ADD STOP</button></section>
+<section class="section"><div class="sectionhead"><div><h2>Route sections</h2><p id="routehint">Your delivery stops appear here.</p></div><button class="textbtn" id="clear">Reset day</button></div><div id="stops" class="stops empty">No stops added yet.</div><button class="btn accent" id="optimize">✦ OPTIMIZE STOPS BY LOCATION</button><button class="btn secondary" id="maps">START ROUTE IN GOOGLE MAPS →</button><p class="fineprint">Optimization uses address lookup and road-distance data when online. Always review the route before driving.</p></section>
+<section class="panel install" id="installbox"><div><b>Install SMART ROUTE PRO</b><p>Add it to your Home Screen for an app-like experience.</p></div><button class="btn primary" id="install" hidden>INSTALL</button><p class="fineprint" id="installhelp">iPhone: open this page in Safari, tap Share, then “Add to Home Screen”.</p></section>
+</main><footer>SMART ROUTE PRO · DRIVE SMART. DELIVER MORE.</footer>
+<div class="toast" id="toast" role="status"></div><script src="./app.js"></script>
+</body></html>
